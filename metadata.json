@@ -1,0 +1,6 @@
+{
+  "name": "Top-down Shooter Prototype",
+  "description": "A basic top-down shooter game where you move with WASD, aim with mouse, auto-shoot, and survive against enemies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
